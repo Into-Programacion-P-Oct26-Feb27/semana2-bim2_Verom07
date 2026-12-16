@@ -33,6 +33,8 @@ public class Ejemplo011 {
         boolean[] arreglo5 = new boolean[5];
         
         int tamanio = arreglo1.length;
+        // .length permite asignar el valor del tamaño del arreglo al que se esta igualando
+        
         
         System.out.printf("%d\n", tamanio);
         
