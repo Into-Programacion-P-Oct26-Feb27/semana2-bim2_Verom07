@@ -9,7 +9,7 @@ import java.util.Locale;
 import java.util.Scanner;
 
 /**
- *
+ * 
  * @author reroes
  */
 public class Ejemplo044 {
